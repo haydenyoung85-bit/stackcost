@@ -1,4 +1,7 @@
 {
- "checked": "2026-11-23T09:18",
- "issues": []
+ "checked": "2026-11-30T09:12",
+ "issues": [
+  "hetzner: prices on page changed (+['\u20ac 80.70'] -['\u20ac 78.70'])",
+  "racknerd: prices on page changed (+['$349'] -[])"
+ ]
 }
