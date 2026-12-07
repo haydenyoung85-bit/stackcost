@@ -28,10 +28,10 @@ var cf=$("#calc");if(cf){var list=$("#wfs");
   var need=ex>200000?8:ex>20000?4:2;
   var v=rows.filter(function(x){return x.p.verified&&x.p.currency=="USD"&&x.renew!=null&&x.ram!=null&&x.ram>=need&&x.h.type!="paas"}).sort(function(a,b){return a.renew-b.renew})[0];
   $("#ex").textContent=Math.round(ex).toLocaleString();
-  var cc=t?(bill=="annual"?t.annual_mo:t.monthly):null;
-  $("#cloud").innerHTML=t?"$"+cc+"<span class=small>/mo</span>":"Enterprise";$("#cloudn").textContent=t?"n8n "+t.name+" ("+t.executions.toLocaleString()+" exec/mo)":"over "+tiers[tiers.length-1].executions.toLocaleString()+" exec/mo — contact n8n sales";
+  var cc=t?(bill=="annual"?t.annual_mo:t.monthly):null,ns=sym[D.n8n_cloud.currency||"USD"],eu=ns!="$";
+  $("#cloud").innerHTML=t?ns+cc+"<span class=small>/mo</span>":"Enterprise";$("#cloudn").textContent=t?"n8n "+t.name+" ("+t.executions.toLocaleString()+" exec/mo)":"over "+tiers[tiers.length-1].executions.toLocaleString()+" exec/mo — contact n8n sales";
   $("#vps").innerHTML=v?"$"+v.renew.toFixed(2)+"<span class=small>/mo</span>":"—";$("#vpsn").textContent=v?v.h.name+" "+v.p.name+" ("+v.ram+" GB RAM, renewal price, "+v.p.term+")":"";
-  var s=$("#save");if(t&&v){var y=(cc-v.renew)*12;s.innerHTML=(y>=0?"Self-hosting saves <b>$"+y.toFixed(0)+"/yr</b>":"n8n Cloud is cheaper by <b>$"+(-y).toFixed(0)+"/yr</b>")+" on sticker price. Add your own time for updates & backups (est. 1–2 h/mo).";}
+  var s=$("#save");if(t&&v){var y=(cc-v.renew)*12;s.innerHTML=(y>=0?"Self-hosting saves about <b>"+(eu?"":"$")+y.toFixed(0)+"/yr</b>":"n8n Cloud is cheaper by about <b>"+(eu?"":"$")+(-y).toFixed(0)+"/yr</b>")+" on sticker price"+(eu?" (n8n lists euros; compared at face value, so the real dollar gap is a bit larger)":"")+". Add your own time for updates & backups (est. 1–2 h/mo).";}
   else s.innerHTML="Above n8n Cloud's published tiers, self-hosting is the only fixed-price option: from <b>$"+(v?v.renew.toFixed(2):"?")+"/mo</b> with unlimited executions.";
   $("#needram").textContent=need}
  addRow(5,"720");addRow(3,"30");$("#add").onclick=function(){addRow(1,"30");calc()};cf.addEventListener("input",calc);cf.addEventListener("change",calc);calc()}
