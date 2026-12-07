@@ -690,7 +690,7 @@
    {
     "name": "Business",
     "hosting": "self-hosted",
-    "monthly": 960,
+    "monthly": 800,
     "annual_mo": 667,
     "executions": 40000,
     "concurrency": null
