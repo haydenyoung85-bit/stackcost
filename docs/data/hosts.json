@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "hosts": [
   {
    "id": "hostinger",
@@ -30,7 +30,7 @@
      "storage_gb": 100,
      "storage_type": "NVMe",
      "currency": "USD",
-     "intro_price_mo": 8.79,
+     "intro_price_mo": 8.99,
      "renewal_price_mo": 14.99,
      "term": "24 months prepaid",
      "verified": true,
@@ -76,7 +76,7 @@
      "renewal_price_mo": 9.99,
      "term": "24 months prepaid",
      "verified": true,
-     "note": "Hostinger's n8n plan (shown as 'VM 1' on hostinger.com/self-hosted-n8n, n8n template). Intro price is Hostinger's Black Friday/Cyber Week promo (seen 2026-11-23; on 2026-12-07 the banner said 'Last chance! Cyber Week', so it may end soon); $119.76 upfront for 24 months, renews at $9.99/mo."
+     "note": "Hostinger's n8n plan (shown as 'VM 1' on hostinger.com/self-hosted-n8n, n8n template). Intro price is a Hostinger promo ('Up to 67% off'; the Cyber Week banner was gone on 2026-12-14); $119.76 upfront for 24 months, renews at $9.99/mo."
     },
     {
      "name": "VM 2 (n8n)",
@@ -85,11 +85,11 @@
      "storage_gb": 80,
      "storage_type": "NVMe",
      "currency": "USD",
-     "intro_price_mo": 6.99,
+     "intro_price_mo": 6.79,
      "renewal_price_mo": 12.99,
      "term": "24 months prepaid",
      "verified": true,
-     "note": "Hostinger's n8n plan (shown as 'VM 2' on hostinger.com/self-hosted-n8n, n8n template). Intro price is Hostinger's Black Friday/Cyber Week promo (seen 2026-11-23; on 2026-12-07 the banner said 'Last chance! Cyber Week', so it may end soon); $167.76 upfront for 24 months, renews at $12.99/mo."
+     "note": "Hostinger's n8n plan (shown as 'VM 2' on hostinger.com/self-hosted-n8n, n8n template). Intro price is a Hostinger promo ('Up to 67% off'; the Cyber Week banner was gone on 2026-12-14); $162.96 upfront for 24 months, renews at $12.99/mo."
     },
     {
      "name": "VM 3 (n8n)",
@@ -102,7 +102,7 @@
      "renewal_price_mo": 15.99,
      "term": "24 months prepaid",
      "verified": true,
-     "note": "Hostinger's n8n plan (shown as 'VM 3' on hostinger.com/self-hosted-n8n, n8n template). Intro price is Hostinger's Black Friday/Cyber Week promo (seen 2026-11-23; on 2026-12-07 the banner said 'Last chance! Cyber Week', so it may end soon); $239.76 upfront for 24 months, renews at $15.99/mo."
+     "note": "Hostinger's n8n plan (shown as 'VM 3' on hostinger.com/self-hosted-n8n, n8n template). Intro price is a Hostinger promo ('Up to 67% off'; the Cyber Week banner was gone on 2026-12-14); $239.76 upfront for 24 months, renews at $15.99/mo."
     },
     {
      "name": "VM 4 (n8n)",
@@ -115,10 +115,10 @@
      "renewal_price_mo": 18.99,
      "term": "24 months prepaid",
      "verified": true,
-     "note": "Hostinger's n8n plan (shown as 'VM 4' on hostinger.com/self-hosted-n8n, n8n template). Intro price is Hostinger's Black Friday/Cyber Week promo (seen 2026-11-23; on 2026-12-07 the banner said 'Last chance! Cyber Week', so it may end soon); $287.76 upfront for 24 months, renews at $18.99/mo."
+     "note": "Hostinger's n8n plan (shown as 'VM 4' on hostinger.com/self-hosted-n8n, n8n template). Intro price is a Hostinger promo ('Up to 67% off'; the Cyber Week banner was gone on 2026-12-14); $287.76 upfront for 24 months, renews at $18.99/mo."
     }
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "affiliate_url": null
   },
   {
@@ -127,62 +127,62 @@
    "type": "vps",
    "one_click_n8n": true,
    "url": "https://contabo.com/en-us/n8n-hosting/",
-   "notes": "Intro price is 'for the first 24 months' on a 24-month term (incl. applicable taxes). Renewal shown = struck-through regular price on the same page; not explicitly labelled as renewal.",
+   "notes": "Intro price is 'for the first 24 months' on a 24-month term (incl. applicable taxes). Renewal shown = struck-through regular price on the same page; not explicitly labelled as renewal. On 2026-12-14 Contabo renamed its Cloud VPS plans (10/20/40/60 became 4/6/12/18, same specs) and raised prices; Cloud VPS 4 has a one-time setup fee on monthly contracts.",
    "plans": [
     {
-     "name": "Cloud VPS 10 (n8n)",
+     "name": "Cloud VPS 4 (n8n)",
      "vcpu": 4,
      "ram_gb": 8,
      "storage_gb": 100,
      "storage_type": "SSD",
      "currency": "USD",
-     "intro_price_mo": 5.28,
-     "renewal_price_mo": 6.6,
+     "intro_price_mo": 6.93,
+     "renewal_price_mo": 7.7,
      "term": "24 months",
      "verified": true,
      "note": "Renewal = regular list price (assumed)"
     },
     {
-     "name": "Cloud VPS 20 (n8n)",
+     "name": "Cloud VPS 6 (n8n)",
      "vcpu": 6,
      "ram_gb": 12,
      "storage_gb": 200,
      "storage_type": "SSD",
      "currency": "USD",
-     "intro_price_mo": 7.2,
-     "renewal_price_mo": 9.0,
+     "intro_price_mo": 8.46,
+     "renewal_price_mo": 9.95,
      "term": "24 months",
      "verified": true,
      "note": "Renewal = regular list price (assumed)"
     },
     {
-     "name": "Cloud VPS 40 (n8n)",
+     "name": "Cloud VPS 12 (n8n)",
      "vcpu": 12,
      "ram_gb": 48,
      "storage_gb": 400,
      "storage_type": "SSD",
      "currency": "USD",
-     "intro_price_mo": 24.0,
-     "renewal_price_mo": 30.0,
+     "intro_price_mo": 25.92,
+     "renewal_price_mo": 32.4,
      "term": "24 months",
      "verified": true,
      "note": "Renewal = regular list price (assumed)"
     },
     {
-     "name": "Cloud VPS 60 (n8n)",
+     "name": "Cloud VPS 18 (n8n)",
      "vcpu": 18,
      "ram_gb": 96,
      "storage_gb": 600,
      "storage_type": "SSD",
      "currency": "USD",
-     "intro_price_mo": 47.04,
-     "renewal_price_mo": 58.8,
+     "intro_price_mo": 46.8,
+     "renewal_price_mo": 62.4,
      "term": "24 months",
      "verified": true,
      "note": "Renewal = regular list price (assumed)"
     }
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "affiliate_url": null
   },
   {
@@ -264,7 +264,7 @@
      "src": "https://www.hetzner.com/cloud/regular-performance/"
     }
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "affiliate_url": null
   },
   {
@@ -328,7 +328,7 @@
      "note": null
     }
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "affiliate_url": null
   },
   {
@@ -438,7 +438,7 @@
      "src": "https://www.racknerd.com/kvm-vps"
     }
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "affiliate_url": "https://my.racknerd.com/aff.php?aff=21700"
   },
   {
@@ -460,7 +460,8 @@
      "renewal_price_mo": 12.0,
      "term": "none (hourly)",
      "verified": true,
-     "note": null
+     "note": null,
+     "transfer_tb": 2
     },
     {
      "name": "Basic 4 GB",
@@ -473,7 +474,8 @@
      "renewal_price_mo": 24.0,
      "term": "none (hourly)",
      "verified": true,
-     "note": null
+     "note": null,
+     "transfer_tb": 4
     },
     {
      "name": "Basic 8 GB",
@@ -486,10 +488,11 @@
      "renewal_price_mo": 48.0,
      "term": "none (hourly)",
      "verified": true,
-     "note": null
+     "note": null,
+     "transfer_tb": 5
     }
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "affiliate_url": null
   },
   {
@@ -544,7 +547,7 @@
      "transfer_tb": 4
     }
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "affiliate_url": null
   },
   {
@@ -599,7 +602,7 @@
      "transfer_tb": 5
     }
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "affiliate_url": null
   },
   {
@@ -637,7 +640,7 @@
      "note": "$20 minimum usage"
     }
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "affiliate_url": null
   },
   {
@@ -662,14 +665,49 @@
      "note": "'starting at $11/mo'; specs not verified"
     }
    ],
-   "checked": "2026-12-07",
-   "affiliate_url": null
+   "checked": "2026-12-14",
+   "affiliate_url": null,
+   "tiers": [
+    {
+     "name": "To try n8n",
+     "vcpu": 1,
+     "ram_gb": 1,
+     "storage_gb": 25,
+     "price_mo": 11,
+     "price_hr": 0.015
+    },
+    {
+     "name": "Standard",
+     "vcpu": 2,
+     "ram_gb": 4,
+     "storage_gb": 60,
+     "price_mo": 16,
+     "price_hr": 0.022
+    },
+    {
+     "name": "Growing",
+     "vcpu": 4,
+     "ram_gb": 8,
+     "storage_gb": 100,
+     "price_mo": 30,
+     "price_hr": 0.041
+    },
+    {
+     "name": "Heavy use",
+     "vcpu": 8,
+     "ram_gb": 16,
+     "storage_gb": 200,
+     "price_mo": 55,
+     "price_hr": 0.076
+    }
+   ],
+   "tiers_note": "Tier list on elest.io/open-source/n8n, checked 2026-12-14: 'lowest price for each size across providers, for a full month of use'; price depends on provider and region. Billed hourly, no commitment. Includes n8n + PostgreSQL + Redis, backups, updates, SSL, monitoring, support."
   }
  ],
  "n8n_cloud": {
   "url": "https://n8n.io/pricing/",
-  "checked": "2026-12-07",
-  "notes": "Executions = full workflow runs, unlimited steps. Business is listed as self-hosted. Prices are listed in EUR on n8n.io/pricing (checked 2026-12-07 from a US connection); n8n shows no USD price for the plans.",
+  "checked": "2026-12-14",
+  "notes": "Executions = full workflow runs, unlimited steps. Business is listed as self-hosted. On 2026-12-14 n8n.io/pricing showed USD (from a US connection; on 2026-12-07 it showed EUR only): Starter $24/$20, Pro $60/$50, Business $960 monthly / $800 billed annually.",
   "plans": [
    {
     "name": "Starter",
@@ -690,8 +728,8 @@
    {
     "name": "Business",
     "hosting": "self-hosted",
-    "monthly": 800,
-    "annual_mo": 667,
+    "monthly": 960,
+    "annual_mo": 800,
     "executions": 40000,
     "concurrency": null
    },
@@ -705,6 +743,6 @@
     "note": "Contact sales"
    }
   ],
-  "currency": "EUR"
+  "currency": "USD"
  }
 }
