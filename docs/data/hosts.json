@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "hosts": [
   {
    "id": "hostinger",
@@ -76,7 +76,7 @@
      "renewal_price_mo": 9.99,
      "term": "24 months prepaid",
      "verified": true,
-     "note": "Hostinger's n8n plan (shown as 'VM 1' on hostinger.com/self-hosted-n8n, n8n template). Intro price is a Hostinger promo ('Up to 67% off'; the Cyber Week banner was gone on 2026-12-14); $119.76 upfront for 24 months, renews at $9.99/mo."
+     "note": "Hostinger's n8n plan (shown as 'VM 1' on hostinger.com/self-hosted-n8n, n8n template). Intro price is a Hostinger promo ('Up to 67% off'; the Cyber Week banner was gone on 2026-12-14; unchanged 2026-12-21); $119.76 upfront for 24 months, renews at $9.99/mo."
     },
     {
      "name": "VM 2 (n8n)",
@@ -85,11 +85,11 @@
      "storage_gb": 80,
      "storage_type": "NVMe",
      "currency": "USD",
-     "intro_price_mo": 6.79,
+     "intro_price_mo": 6.99,
      "renewal_price_mo": 12.99,
      "term": "24 months prepaid",
      "verified": true,
-     "note": "Hostinger's n8n plan (shown as 'VM 2' on hostinger.com/self-hosted-n8n, n8n template). Intro price is a Hostinger promo ('Up to 67% off'; the Cyber Week banner was gone on 2026-12-14); $162.96 upfront for 24 months, renews at $12.99/mo."
+     "note": "Hostinger's n8n plan (shown as 'VM 2' on hostinger.com/self-hosted-n8n, n8n template). Intro price is a Hostinger promo ('Up to 67% off'); $167.76 upfront for 24 months, renews at $12.99/mo. Was $6.79 intro ($162.96 for 24 months) on 2026-12-14."
     },
     {
      "name": "VM 3 (n8n)",
@@ -102,7 +102,7 @@
      "renewal_price_mo": 15.99,
      "term": "24 months prepaid",
      "verified": true,
-     "note": "Hostinger's n8n plan (shown as 'VM 3' on hostinger.com/self-hosted-n8n, n8n template). Intro price is a Hostinger promo ('Up to 67% off'; the Cyber Week banner was gone on 2026-12-14); $239.76 upfront for 24 months, renews at $15.99/mo."
+     "note": "Hostinger's n8n plan (shown as 'VM 3' on hostinger.com/self-hosted-n8n, n8n template). Intro price is a Hostinger promo ('Up to 67% off'; the Cyber Week banner was gone on 2026-12-14; unchanged 2026-12-21); $239.76 upfront for 24 months, renews at $15.99/mo."
     },
     {
      "name": "VM 4 (n8n)",
@@ -115,10 +115,10 @@
      "renewal_price_mo": 18.99,
      "term": "24 months prepaid",
      "verified": true,
-     "note": "Hostinger's n8n plan (shown as 'VM 4' on hostinger.com/self-hosted-n8n, n8n template). Intro price is a Hostinger promo ('Up to 67% off'; the Cyber Week banner was gone on 2026-12-14); $287.76 upfront for 24 months, renews at $18.99/mo."
+     "note": "Hostinger's n8n plan (shown as 'VM 4' on hostinger.com/self-hosted-n8n, n8n template). Intro price is a Hostinger promo ('Up to 67% off'; the Cyber Week banner was gone on 2026-12-14; unchanged 2026-12-21); $287.76 upfront for 24 months, renews at $18.99/mo."
     }
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "affiliate_url": null
   },
   {
@@ -182,7 +182,7 @@
      "note": "Renewal = regular list price (assumed)"
     }
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "affiliate_url": null
   },
   {
@@ -232,7 +232,7 @@
      "renewal_price_mo": 5.49,
      "term": "none (hourly)",
      "verified": true,
-     "note": "Hetzner's 'from' price (Helsinki); Falkenstein \u20ac6.49, Singapore \u20ac7.99. Page showed 'currently unavailable' for all CPX plans when checked 2026-11-16, 2026-11-23, 2026-11-30 and 2026-12-07; 1 GB RAM is too small for most n8n setups",
+     "note": "Hetzner's 'from' price (Helsinki); Falkenstein \u20ac6.49, Singapore \u20ac7.99. Page showed 'currently unavailable' for all CPX plans when checked 2026-11-16, 2026-11-23, 2026-11-30, 2026-12-07, 2026-12-14 and 2026-12-21; 1 GB RAM is too small for most n8n setups",
      "src": "https://www.hetzner.com/cloud/regular-performance/"
     },
     {
@@ -246,7 +246,7 @@
      "renewal_price_mo": 9.99,
      "term": "none (hourly)",
      "verified": true,
-     "note": "Hetzner's 'from' price (Helsinki); Falkenstein \u20ac11.99, Singapore \u20ac15.99. Page showed 'currently unavailable' for all CPX plans when checked 2026-11-16, 2026-11-23, 2026-11-30 and 2026-12-07",
+     "note": "Hetzner's 'from' price (Helsinki); Falkenstein \u20ac11.99, Singapore \u20ac15.99. Page showed 'currently unavailable' for all CPX plans when checked 2026-11-16, 2026-11-23, 2026-11-30, 2026-12-07, 2026-12-14 and 2026-12-21",
      "src": "https://www.hetzner.com/cloud/regular-performance/"
     },
     {
@@ -260,11 +260,11 @@
      "renewal_price_mo": 16.99,
      "term": "none (hourly)",
      "verified": true,
-     "note": "Hetzner's 'from' price (Helsinki); Nuremberg \u20ac19.99, Singapore \u20ac26.99. Page showed 'currently unavailable' for all CPX plans when checked 2026-11-16, 2026-11-23, 2026-11-30 and 2026-12-07",
+     "note": "Hetzner's 'from' price (Helsinki); Nuremberg \u20ac19.99, Singapore \u20ac26.99. Page showed 'currently unavailable' for all CPX plans when checked 2026-11-16, 2026-11-23, 2026-11-30, 2026-12-07, 2026-12-14 and 2026-12-21",
      "src": "https://www.hetzner.com/cloud/regular-performance/"
     }
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "affiliate_url": null
   },
   {
@@ -328,7 +328,7 @@
      "note": null
     }
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "affiliate_url": null
   },
   {
@@ -438,7 +438,7 @@
      "src": "https://www.racknerd.com/kvm-vps"
     }
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "affiliate_url": "https://my.racknerd.com/aff.php?aff=21700"
   },
   {
@@ -492,7 +492,7 @@
      "transfer_tb": 5
     }
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "affiliate_url": null
   },
   {
@@ -547,7 +547,7 @@
      "transfer_tb": 4
     }
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "affiliate_url": null
   },
   {
@@ -602,7 +602,7 @@
      "transfer_tb": 5
     }
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "affiliate_url": null
   },
   {
@@ -640,7 +640,7 @@
      "note": "$20 minimum usage"
     }
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "affiliate_url": null
   },
   {
@@ -665,7 +665,7 @@
      "note": "'starting at $11/mo'; specs not verified"
     }
    ],
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "affiliate_url": null,
    "tiers": [
     {
@@ -706,8 +706,8 @@
  ],
  "n8n_cloud": {
   "url": "https://n8n.io/pricing/",
-  "checked": "2026-12-14",
-  "notes": "Executions = full workflow runs, unlimited steps. Business is listed as self-hosted. On 2026-12-14 n8n.io/pricing showed USD (from a US connection; on 2026-12-07 it showed EUR only): Starter $24/$20, Pro $60/$50, Business $960 monthly / $800 billed annually.",
+  "checked": "2026-12-21",
+  "notes": "Executions = full workflow runs, unlimited steps. Business is listed as self-hosted. On 2026-12-14 n8n.io/pricing showed USD (from a US connection; on 2026-12-07 it showed EUR only): Starter $24/$20, Pro $60/$50, Business $960 monthly / $800 billed annually. Unchanged on 2026-12-21 (USD).",
   "plans": [
    {
     "name": "Starter",

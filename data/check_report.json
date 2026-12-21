@@ -1,7 +1,9 @@
 {
- "checked": "2026-11-30T09:12",
+ "checked": "2026-12-21T09:12",
  "issues": [
-  "hetzner: prices on page changed (+['\u20ac 80.70'] -['\u20ac 78.70'])",
-  "racknerd: prices on page changed (+['$349'] -[])"
+  "hostinger VM 2 (n8n) intro_price_mo=6.79 no longer found on page",
+  "hostinger: prices on page changed (+['$167.76', '$6.99'] -['$162.96', '$6.79'])",
+  "hetzner: prices on page changed (+['\u20ac 71.70'] -['\u20ac 86.70'])",
+  "n8n: prices on page changed (+['$\\n2', '$\\n5', '$\\n6', '$\\n8', '$\\n9'] -[])"
  ]
 }
